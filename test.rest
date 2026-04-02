@@ -1,0 +1,5 @@
+### Protected
+GET http://localhost:3000/api/protected
+
+### Logs
+GET http://localhost:3000/api/logs
